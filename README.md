@@ -72,4 +72,4 @@ Each data point has a probability of belonging to each cluster instead of being 
 
 ---
 ## Author
-Anurag Yadav
+Niharika Banothu
